@@ -1,0 +1,134 @@
+.bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0.75rem 1.5rem;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  z-index: 90;
+}
+
+.placeholder {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  width: 100%;
+  text-align: center;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  min-width: 140px;
+}
+
+.title {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.artist {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.controlBtn,
+.playBtn {
+  background: var(--surface-hover);
+  border: 1px solid var(--border);
+  color: var(--text);
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.controlBtn:disabled,
+.playBtn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.controlBtn:not(:disabled):hover,
+.playBtn:not(:disabled):hover {
+  background: var(--border);
+  border-color: var(--accent);
+}
+
+.playBtn {
+  width: 3rem;
+  height: 3rem;
+  font-size: 1.25rem;
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--bg);
+}
+
+.playBtn:not(:disabled):hover {
+  background: var(--accent-dim);
+  border-color: var(--accent-dim);
+  color: var(--bg);
+}
+
+.progressWrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.time {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  flex-shrink: 0;
+}
+
+.progressBar {
+  flex: 1;
+  height: 6px;
+  background: var(--surface-hover);
+  border-radius: 3px;
+  cursor: pointer;
+  overflow: hidden;
+  min-width: 80px;
+}
+
+.progressFill {
+  height: 100%;
+  background: var(--accent);
+  border-radius: 3px;
+  transition: width 0.1s linear;
+}
+
+@media (max-width: 640px) {
+  .bar {
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .info {
+    min-width: 100%;
+    order: -1;
+  }
+
+  .progressWrap {
+    width: 100%;
+    order: 1;
+  }
+}

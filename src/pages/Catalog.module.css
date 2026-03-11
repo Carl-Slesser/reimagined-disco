@@ -1,0 +1,90 @@
+.catalog {
+  padding-bottom: 6rem;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 800;
+  margin: 0 0 0.25rem;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  margin: 0 0 2rem;
+}
+
+.trackList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.trackItem {
+  margin: 0;
+}
+
+.trackButton {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text);
+  text-align: left;
+  transition: background 0.2s, border-color 0.2s;
+}
+
+.trackButton:hover {
+  background: var(--surface-hover);
+  border-color: var(--accent);
+}
+
+.trackActive {
+  border-color: var(--accent);
+  background: var(--surface-hover);
+}
+
+.trackNum {
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--surface-hover);
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.trackActive .trackNum {
+  background: var(--accent);
+  color: var(--bg);
+}
+
+.trackInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.trackTitle {
+  font-weight: 600;
+}
+
+.trackMeta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.playerSpacer {
+  height: 1px;
+  visibility: hidden;
+}

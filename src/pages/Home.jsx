@@ -1,0 +1,39 @@
+import { Link } from 'react-router-dom'
+import styles from './Home.module.css'
+
+export default function Home() {
+  return (
+    <div className={styles.home}>
+      <section className={styles.hero}>
+        <h1 className={styles.heroTitle}>
+          Grounded <span className={styles.accent}>Records</span>
+        </h1>
+        <p className={styles.heroSub}>
+          Beats, stems, and sound design from the studio.
+        </p>
+        <div className={styles.heroCta}>
+          <Link to="/catalog" className={styles.ctaPrimary}>
+            Listen to catalog
+          </Link>
+          <Link to="/shop" className={styles.ctaSecondary}>
+            Visit shop
+          </Link>
+        </div>
+      </section>
+      <section className={styles.features}>
+        <div className={styles.feature}>
+          <span className={styles.featureIcon}>▶</span>
+          <h3>Back catalog</h3>
+          <p>Stream full tracks and demos.</p>
+          <Link to="/catalog">Explore catalog →</Link>
+        </div>
+        <div className={styles.feature}>
+          <span className={styles.featureIcon}>🛒</span>
+          <h3>Shop</h3>
+          <p>Sample packs, stems, and merch.</p>
+          <Link to="/shop">Go to shop →</Link>
+        </div>
+      </section>
+    </div>
+  )
+}
