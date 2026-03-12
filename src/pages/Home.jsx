@@ -1,10 +1,12 @@
 import { Link } from 'react-router-dom'
+import InstagramWidget from '../components/InstagramWidget'
 import styles from './Home.module.css'
 
 export default function Home() {
   return (
     <div className={styles.home}>
       <section className={styles.hero}>
+        <img src="/logo.png" alt="Grounded Records" className={styles.heroLogo} />
         <h1 className={styles.heroTitle}>
           Grounded <span className={styles.accent}>Records</span>
         </h1>
@@ -33,7 +35,20 @@ export default function Home() {
           <p>Sample packs, stems, and merch.</p>
           <Link to="/shop">Go to shop →</Link>
         </div>
+        <div className={styles.feature}>
+          <span className={styles.featureIcon}>✦</span>
+          <h3>About us</h3>
+          <p>Meet the founders, Carl Slesser and Simon Firmin.</p>
+          <Link to="/about">Meet the team →</Link>
+        </div>
+        <div className={styles.feature}>
+          <span className={styles.featureIcon}>▶</span>
+          <h3>Videos</h3>
+          <p>Watch the latest on our YouTube channel.</p>
+          <Link to="/videos">Watch on YouTube →</Link>
+        </div>
       </section>
+      <InstagramWidget />
     </div>
   )
 }

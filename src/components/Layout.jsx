@@ -8,7 +8,7 @@ export default function Layout({ children }) {
     <div className={styles.wrapper}>
       <header className={styles.header}>
         <Link to="/" className={styles.logo}>
-          Grounded Records
+          <img src="/logo.png" alt="Grounded Records" className={styles.logoImg} />
         </Link>
         <nav className={styles.nav}>
           <Link
@@ -29,10 +29,23 @@ export default function Layout({ children }) {
           >
             Shop
           </Link>
+          <Link
+            to="/about"
+            className={location.pathname === '/about' ? styles.navActive : ''}
+          >
+            About
+          </Link>
+          <Link
+            to="/videos"
+            className={location.pathname === '/videos' ? styles.navActive : ''}
+          >
+            Videos
+          </Link>
         </nav>
       </header>
       <main className={styles.main}>{children}</main>
       <footer className={styles.footer}>
+        <img src="/logo.png" alt="Grounded Records" className={styles.footerLogo} />
         <span className={styles.footerText}>© Grounded Records</span>
       </footer>
     </div>

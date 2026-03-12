@@ -9,6 +9,7 @@ export default function AudioPlayer({ track, onNext, onPrevious, hasNext, hasPre
 
   useEffect(() => {
     if (!track) return
+    setIsPlaying(false)
     setCurrentTime(0)
     setDuration(track.durationSeconds || 0)
     if (audioRef.current) {

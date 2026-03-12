@@ -18,16 +18,20 @@
 }
 
 .logo {
-  font-weight: 800;
-  font-size: 1.25rem;
-  letter-spacing: 0.02em;
-  color: var(--text);
+  display: flex;
+  align-items: center;
   text-decoration: none;
 }
 
 .logo:hover {
-  color: var(--accent);
   text-decoration: none;
+}
+
+.logoImg {
+  height: 44px;
+  width: auto;
+  display: block;
+  object-fit: contain;
 }
 
 .nav {
@@ -60,6 +64,17 @@
   padding: 1.5rem 2rem;
   border-top: 1px solid var(--border);
   text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.footerLogo {
+  height: 56px;
+  width: auto;
+  object-fit: contain;
+  opacity: 0.9;
 }
 
 .footerText {
